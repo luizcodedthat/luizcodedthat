@@ -8,7 +8,7 @@
 
 ### Oi, eu sou o Luiz
 
-Sou formado em Análise e Desenvolvimento de Sistemas pelo IFPE Palmares, no Brasil, e lidero a área de tecnologia da [KYU Corp](https://github.com/KyuCorporation), uma startup de fábrica de software. Gosto de juntar desenvolvimento web, inteligência artificial e pesquisa, principalmente quando o resultado serve para a saúde ou para a acessibilidade.
+Sou formado em Análise e Desenvolvimento de Sistemas pelo IFPE, no Brasil, e lidero a área de tecnologia da [KYU Corp](https://github.com/KyuCorporation), uma startup de fábrica de software. Gosto de juntar desenvolvimento web, inteligência artificial e pesquisa, principalmente quando o resultado serve para a saúde ou para a acessibilidade.
 
 E sim, dá pra programar tomando chá em vez de café.
 

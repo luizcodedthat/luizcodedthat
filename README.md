@@ -8,7 +8,7 @@
 
 ### Hi, I'm Luiz
 
-I have a degree in Systems Analysis and Development from IFPE Palmares, in Brazil, and I lead the technology side of [KYU Corp](https://github.com/KyuCorporation), a software factory startup. I like bringing together web development, artificial intelligence and research, especially when the result helps with health or accessibility.
+I have a degree in Systems Analysis and Development from IFPE, in Brazil, and I lead the technology side of [KYU Corp](https://github.com/KyuCorporation), a software factory startup. I like bringing together web development, artificial intelligence and research, especially when the result helps with health or accessibility.
 
 And yes, you can code on tea instead of coffee.
 
