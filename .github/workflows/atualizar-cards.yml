@@ -1,0 +1,51 @@
+name: Atualizar cards
+
+on:
+  schedule:
+    - cron: "37 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    strategy:
+      max-parallel: 1
+      matrix:
+        include:
+          - { sufixo: en, locale: en }
+          - { sufixo: pt, locale: pt-br }
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Gerar estatísticas
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&locale=${{ matrix.locale }}&include_all_commits=true&hide=stars,contribs&show=reviews&hide_rank=true&show_icons=true&hide_border=true&disable_animations=true&card_width=400&title_color=9d6fe0&icon_color=e0709a&text_color=7d8590&bg_color=00000000
+          path: assets/stats-${{ matrix.sufixo }}.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Gerar linguagens mais usadas
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          # Atlantic-Land-Game fica de fora porque traz o three.js inteiro e distorce o JavaScript
+          options: username=${{ github.repository_owner }}&locale=${{ matrix.locale }}&layout=compact&langs_count=8&hide=jupyter%20notebook&exclude_repo=Atlantic-Land-Game&hide_border=true&disable_animations=true&card_width=400&title_color=9d6fe0&text_color=7d8590&bg_color=00000000
+          path: assets/linguagens-${{ matrix.sufixo }}.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Salvar os cards que mudaram
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-*.svg assets/linguagens-*.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Atualiza os cards do perfil"
+          git push
