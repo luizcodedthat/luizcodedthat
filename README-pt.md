@@ -40,24 +40,40 @@ Mais no meu [ORCID](https://orcid.org/0009-0008-4130-7742).
 
 ## <img src="./assets/megafone.png" width="60" align="center" alt=""> Ferramentas
 
-<table>
-  <tr>
-    <td><b>Linguagens</b></td>
-    <td><img src="./assets/tech/python.svg" height="36" alt="Python" title="Python">&nbsp;&nbsp;<img src="./assets/tech/java.svg" height="36" alt="Java" title="Java">&nbsp;&nbsp;<img src="./assets/tech/typescript.svg" height="36" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;<img src="./assets/tech/javascript.svg" height="36" alt="JavaScript" title="JavaScript">&nbsp;&nbsp;<img src="./assets/tech/rust.svg" height="36" alt="Rust" title="Rust"></td>
-  </tr>
-  <tr>
-    <td><b>Web</b></td>
-    <td><img src="./assets/tech/spring.svg" height="36" alt="Spring Boot" title="Spring Boot">&nbsp;&nbsp;<img src="./assets/tech/fastapi.svg" height="36" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;<img src="./assets/tech/vuejs.svg" height="36" alt="Vue" title="Vue">&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/nextjs-escuro.svg"><img src="./assets/tech/nextjs.svg" height="36" alt="Next.js" title="Next.js"></picture></td>
-  </tr>
-  <tr>
-    <td><b>Dados e IA</b></td>
-    <td><img src="./assets/tech/postgresql.svg" height="36" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;<img src="./assets/tech/mongodb.svg" height="36" alt="MongoDB" title="MongoDB">&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/scikitlearn-escuro.svg"><img src="./assets/tech/scikitlearn.svg" height="36" alt="scikit-learn" title="scikit-learn"></picture></td>
-  </tr>
-  <tr>
-    <td><b>Infra e IoT</b></td>
-    <td><img src="./assets/tech/docker.svg" height="36" alt="Docker" title="Docker">&nbsp;&nbsp;<img src="./assets/tech/githubactions.svg" height="36" alt="GitHub Actions" title="GitHub Actions">&nbsp;&nbsp;<img src="./assets/tech/espressif.svg" height="36" alt="ESP32" title="ESP32"></td>
-  </tr>
-</table>
+<h3 align="center">Linguagens</h3>
+
+<p align="center">
+  <img src="./assets/tech/python.svg" height="36" alt="Python" title="Python">&nbsp;&nbsp;
+  <img src="./assets/tech/java.svg" height="36" alt="Java" title="Java">&nbsp;&nbsp;
+  <img src="./assets/tech/typescript.svg" height="36" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;
+  <img src="./assets/tech/javascript.svg" height="36" alt="JavaScript" title="JavaScript">&nbsp;&nbsp;
+  <img src="./assets/tech/rust.svg" height="36" alt="Rust" title="Rust">
+</p>
+
+<h3 align="center">Web</h3>
+
+<p align="center">
+  <img src="./assets/tech/spring.svg" height="36" alt="Spring Boot" title="Spring Boot">&nbsp;&nbsp;
+  <img src="./assets/tech/fastapi.svg" height="36" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;
+  <img src="./assets/tech/vuejs.svg" height="36" alt="Vue" title="Vue">&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/nextjs-escuro.svg"><img src="./assets/tech/nextjs.svg" height="36" alt="Next.js" title="Next.js"></picture>
+</p>
+
+<h3 align="center">Dados e IA</h3>
+
+<p align="center">
+  <img src="./assets/tech/postgresql.svg" height="36" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;
+  <img src="./assets/tech/mongodb.svg" height="36" alt="MongoDB" title="MongoDB">&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech/scikitlearn-escuro.svg"><img src="./assets/tech/scikitlearn.svg" height="36" alt="scikit-learn" title="scikit-learn"></picture>
+</p>
+
+<h3 align="center">Infra e IoT</h3>
+
+<p align="center">
+  <img src="./assets/tech/docker.svg" height="36" alt="Docker" title="Docker">&nbsp;&nbsp;
+  <img src="./assets/tech/githubactions.svg" height="36" alt="GitHub Actions" title="GitHub Actions">&nbsp;&nbsp;
+  <img src="./assets/tech/espressif.svg" height="36" alt="ESP32" title="ESP32">
+</p>
 
 ## <img src="./assets/telefone.png" width="60" align="center" alt=""> Contato
 
