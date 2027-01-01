@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Estat&#237;sticas do GitHub de Luiz Eduardo, Rank: B</title>
-        <desc id="descId">Total de Commits  : 1112, Total de PRs: 192, Total de PRs revisados: 14, Total de Issues: 13</desc>
+        <desc id="descId">Total de Commits  : 1135, Total de PRs: 200, Total de PRs revisados: 14, Total de Issues: 13</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 128.42661325913926;
+        stroke-dashoffset: 127.65952151564943;
       }
     }
   
@@ -173,7 +173,7 @@
         x="274.01"
         y="12.5"
         data-testid="prs"
-      >192</text>
+      >200</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
